@@ -1,0 +1,4 @@
+<img align="right" src="https://github.com/user-attachments/assets/a89972a4-f82f-4648-ad0b-5cfc8f51c2ae" width="400px">
+To find duplicates, the developers of the original Kardia algorithm used several techniques to pairwise compare all database entries with each other using algorithms like the Levenshtein distance or Cosine-compare to find word similarity. The algorithms themselves are computationally intensive, and so comparing every database entry to every other database entry cannot be done, as the runtime would be O(n<sup>2</sup>). 
+
+To solve this, the developers of the old Kardia algorithm used a mean-shift clustering approach, which uses a window that slides down an alphabetically sorted version of the database, comparing each database entry to a few other database entries further down the line.
