@@ -38,7 +38,10 @@ The approach for database clustering involved four main steps:
 
 4. Query hash table to get clusters 
 
+# Diagram
  
+![Diagram](https://github.com/user-attachments/assets/468ab6ae-a307-471b-9092-c52abf99a044)
+
 
 # Resources 
 ChatGPT was helpful in further understanding and python implementation help. 
