@@ -4,15 +4,15 @@ This algorithm can be used as a clustering method for specific clusters (Like do
 
 # Pros 
 
-O(n) time to compute hashes for all entries. Close to O(1) time to look up buckets an item fits into. 
+- O(n) time to compute hashes for all entries. Close to O(1) time to look up buckets an item fits into. 
 
-Avoids property cluster algorithm by using a single algorithm to cluster data taking all properties into account. 
+- Avoids property cluster algorithm by using a single algorithm to cluster data taking all properties into account. 
 
 # Cons 
 
-Lower quality results than binning algorithms operating on single property 
+- Lower quality results than binning algorithms operating on single property 
 
-From limited testing, it sometimes splits groups that should be together into multiple groups 
+- From limited testing, it sometimes splits groups that should be together into multiple groups 
 
 # Other notes 
 
