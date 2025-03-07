@@ -26,7 +26,7 @@ Threshold: How close entries need must be to be considered potential duplicates.
 
 # Implementation 
 
-I used the datasketch python library in my prototyping and testing. 
+I used the datasketch python library in my prototyping and testing. An example can be found in this repository [here].(https://github.com/joshuacappella/duplicate-record-clustering-algorithms/blob/main/MinHash/minHash-example.py)
 
 The approach for database clustering involved four main steps: 
 
