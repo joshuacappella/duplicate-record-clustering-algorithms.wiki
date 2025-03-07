@@ -7,10 +7,10 @@ Kardia is project by LightSys, which you can read about here: https://lightsys.o
 
 To find duplicates, each database entry has its properties such as first name, last name, or email address clustered with other entries which have properties which are similar. Three approaches were explored to perform this clustering:
 
-Storage and retrieval of properties using a trie a fixed number of characters deep. Read more at: https://en.wikipedia.org/wiki/Trie, or at the wiki page [[here|Trie Based Clustering]].
+Storage and retrieval of properties using a trie a fixed number of characters deep. Read more at: https://en.wikipedia.org/wiki/Trie, or for more insight into our method, view our wiki page [[here|Trie Based Clustering]].
 
-Double Metaphone, which groups properties together based on their phonetic pronunciations. This works best for properties which have pronunciations, such as first and last names. Read more at: https://en.wikipedia.org/wiki/Metaphone#Double_Metaphone or at the wiki page [[here|Double Metaphone Based Clustering]].
+Double Metaphone, which groups properties together based on their phonetic pronunciations. This works best for properties which have pronunciations, such as first and last names. Read more at: https://en.wikipedia.org/wiki/Metaphone#Double_Metaphone, or for more insight into our method, view our wiki page [[here|Double Metaphone Based Clustering]].
 
-MinHash, which groups similar strings together based on how much they have in common. Read more at: https://en.wikipedia.org/wiki/MinHash or, to learn more about our specific at the wiki page [[here|MinHash Based Clustering]].
+MinHash, which groups similar strings together based on how much they have in common. Read more at: https://en.wikipedia.org/wiki/MinHash, or for more insight into our method, view our wiki page [[here|MinHash Based Clustering]].
 
-After all the database entries have had their properties grouped together, pairs of entries with two or more shared property clusters are identified for doing a more exhaustive comparison to identify duplicates. The algorithm that was chosen to perform this synthesis of properties between database entries is a variation of the Highly Connected Subgraphs (HCS) algorithm. Read more at: https://en.wikipedia.org/wiki/HCS_clustering_algorithm
+After all the database entries have had their properties grouped together, pairs of entries with two or more shared property clusters are identified for doing a more exhaustive comparison to identify duplicates. The algorithm that was chosen to perform this synthesis of properties between database entries is a variation of the Highly Connected Subgraphs (HCS) algorithm. Read more at: https://en.wikipedia.org/wiki/HCS_clustering_algorithm, or for more insight into our method, view our wiki page [[here|Associative Map Pairwise Clustering]].
