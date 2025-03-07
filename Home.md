@@ -5,12 +5,14 @@ The goal of this project was to find duplicate entries in Kardia's database afte
 
 Kardia is project by LightSys, which you can read about here: https://lightsys.org/?page=Kardia+and+Centrallix
 
-To find duplicates, each database entry has its properties such as first name, last name, or email address clustered with other entries which have properties which are similar. Three approaches were explored to perform this clustering:
+The current duplicate finding method uses an algorithm that typically runs in O(n<sup>2</sup>) time, but condenses that algorithm to run on a small "window" which slides down the database. To understand how the old duplicate finding method works, view our wiki page [[here|Old Kardia Duplicate Algorithm]].
 
-Storage and retrieval of properties using a trie a fixed number of characters deep. Read more at: https://en.wikipedia.org/wiki/Trie, or for more insight into our method, view our wiki page [[here|Trie Based Clustering]].
+To find duplicates, each database entry has its properties such as first name, last name, or email address clustered with other entries which have properties which are similar. Three approaches were explored to perform this clustering this week:
 
-Double Metaphone, which groups properties together based on their phonetic pronunciations. This works best for properties which have pronunciations, such as first and last names. Read more at: https://en.wikipedia.org/wiki/Metaphone#Double_Metaphone, or for more insight into our method, view our wiki page [[here|Double Metaphone Based Clustering]].
+1. Storage and retrieval of properties using a trie a fixed number of characters deep. Read more at: https://en.wikipedia.org/wiki/Trie, or for more insight into our method, view our wiki page [[here|Trie Based Clustering]].
 
-MinHash, which groups similar strings together based on how much they have in common. Read more at: https://en.wikipedia.org/wiki/MinHash, or for more insight into our method, view our wiki page [[here|MinHash Based Clustering]].
+1. Double Metaphone, which groups properties together based on their phonetic pronunciations. This works best for properties which have pronunciations, such as first and last names. Read more at: https://en.wikipedia.org/wiki/Metaphone#Double_Metaphone, or for more insight into our method, view our wiki page [[here|Double Metaphone Based Clustering]].
+
+1. MinHash, which groups similar strings together based on how much they have in common. Read more at: https://en.wikipedia.org/wiki/MinHash, or for more insight into our method, view our wiki page [[here|MinHash Based Clustering]].
 
 After all the database entries have had their properties grouped together, pairs of entries with two or more shared property clusters are identified for doing a more exhaustive comparison to identify duplicates. The algorithm that was chosen to perform this synthesis of properties between database entries is a variation of the Highly Connected Subgraphs (HCS) algorithm. Read more at: https://en.wikipedia.org/wiki/HCS_clustering_algorithm, or for more insight into our method, view our wiki page [[here|Associative Map Pairwise Clustering]].
