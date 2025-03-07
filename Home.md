@@ -1,5 +1,3 @@
-March 2025 LightSys Code-a-thon Week 1 Code-a-thon Team SnowFun.
-
 The goal of this project was to find duplicate entries in Kardia's database after the duplicate entries have already been made in less complexity than O(n<sup>2</sup>) time.
 
 Kardia is project by LightSys, which you can read about here: https://lightsys.org/?page=Kardia+and+Centrallix
