@@ -1,3 +1,4 @@
 # Table of Contents
-**[Home](Home#heading--1)**<br />
-**[[Old Kardia Duplicate Finding Algorithm]]**
+**[[Home]]**<br />
+**[[Old Kardia Duplicate Finding Algorithm]]**<br />
+**[[MinHash Based Clustering]]**
