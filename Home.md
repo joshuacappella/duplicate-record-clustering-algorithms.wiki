@@ -2,7 +2,7 @@ The goal of this project was to find duplicate entries in Kardia's database afte
 
 Kardia is a project by LightSys, which you can read about here: https://lightsys.org/?page=Kardia+and+Centrallix
 
-The current duplicate finding method uses an algorithm that typically runs in O(n<sup>2</sup>) time, but condenses that algorithm to run on a small "window" which slides down the database. To understand how the old duplicate finding method works, view our wiki page [[here|Old Kardia Duplicate Algorithm]].
+The current duplicate finding method uses an algorithm that typically runs in O(n<sup>2</sup>) time, but condenses that algorithm to run on a small "window" which slides down the database. To understand how the old duplicate finding method works, view our wiki page [[here|Old Kardia Duplicate Finding Algorithm]].
 
 To find duplicates, each database entry has its properties such as first name, last name, or email address clustered with other entries which have properties which are similar. Three approaches were explored to perform this clustering this week:
 
