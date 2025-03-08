@@ -4,6 +4,8 @@ Kardia is a project by LightSys, which you can read about here: https://lightsys
 
 The current duplicate finding method uses an algorithm that typically runs in O(n<sup>2</sup>) time, but condenses that algorithm to run on a small "window" which slides down the database. To understand how the old duplicate finding method works, view our wiki page [[here|Old Kardia Duplicate Finding Algorithm]].
 
+[[Definitions|Definitions]].
+
 To find duplicates, each database entry has its properties such as first name, last name, or email address clustered with other entries which have properties which are similar. Three approaches were explored to perform this clustering this week:
 
 1. Storage and retrieval of properties using a trie a fixed number of characters deep. Read more at: https://en.wikipedia.org/wiki/Trie, or for more insight into our method, view our wiki page [[here|Trie Based Clustering]].
