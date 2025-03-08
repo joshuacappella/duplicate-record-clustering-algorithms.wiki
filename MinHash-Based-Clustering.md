@@ -45,4 +45,5 @@ The approach for database clustering involved four main steps:
 
 # Resources 
 ChatGPT was helpful in further understanding and python implementation help. 
-This source was helpful in helping me understand it: https://www.pinecone.io/learn/series/faiss/locality-sensitive-hashing/ 
+This source was helpful in helping me understand it: https://www.pinecone.io/learn/series/faiss/locality-sensitive-hashing/
+Chart made using draw.io 
