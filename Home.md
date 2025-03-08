@@ -22,3 +22,12 @@ A visualization of the process is shown below:
 
 
 A promising alternative to clustering based on properties and using our HCS variation to combine the clusters is MinHashing. It may also be used on database entire entries to cluster them in one step. Learn more about this method [[here|MinHash Based Clustering]].
+
+# Resources
+Databases for names: 
+
+-Kardia Database (Requires contacting LightSys to retrieve Virtual Machine Access)
+
+-US Baby Names Taken by Social Security Applications (for testing first and last names) [[here|https://www.kaggle.com/datasets/kaggle/us-baby-names?select=NationalNames.csv]]
+
+-List of nearly 5000 unique names (for testing similarly spelled names) [[here|https://github.com/dominictarr/random-name/blob/master/first-names.txt]]
