@@ -1,5 +1,3 @@
-# Overall Next Steps 
-
 * Read our wiki and docs (lol hello 👋 )
 
 * Hook up output data of algorithms to input data of cluster_relations 
