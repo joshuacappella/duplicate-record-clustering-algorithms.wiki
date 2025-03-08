@@ -36,18 +36,18 @@ Strategy For Property Cluster Relations Algorithm:
 _Assuming each algorithm creates a property cluster list/HashMap of lists. Each list contains the indices of the entries associated with that property cluster _
 
 ```python
-#Determine threshold for how many properties two entries need to have in common to be considered duplicates 
-#Call each map and operate on each list 
-#For each key of the map, operate on the list by creating maps to count association for each entry 
-     #The keys for these association maps should be the IDs of each possible entry in the database 
-     #For each index within the list, 
-         #if list.length == 1, do nothing, 
-         #if list.length > 1, declare the current index the target 
-             #For each index after target 
-                 #add one to the association counter for the association map  
-                 #entry for the given index 
-                 #if counter is now == threshold, save pair (target, index we’re on after target) to final list 
-#Return list
+# Determine threshold for how many properties two entries need to have in common to be considered duplicates 
+# Call each map and operate on each list 
+# For each key of the map, operate on the list by creating maps to count association for each entry 
+     # The keys for these association maps should be the IDs of each possible entry in the database 
+     # For each index within the list, 
+         # if list.length == 1, do nothing, 
+         # if list.length > 1, declare the current index the target 
+             # For each index after target 
+                 # add one to the association counter for the association map  
+                 # entry for the given index 
+                 # if counter is now == threshold, save pair (target, index we’re on after target) to final list 
+# Return list
 ```
 
 
