@@ -5,5 +5,5 @@
 **[[Trie Based Clustering]]**<br />
 **[[Double Metaphone Based Clustering]]**<br />
 **[[Associative Map Pairwise Clustering]]**<br />
-**[[MinHash Based Clustering]]**
+**[[MinHash Based Clustering]]**<br />
 **[[Overall Next Steps]]**
