@@ -11,7 +11,7 @@ This algorithm can be used as a clustering method for property types which are l
 
 # Cons 
 
-- Does not handle typos or different spellings of names. For example, Stephen and Steven would not be grouped together by a 4 character deep trie.
+- Does not handle typos or different spellings of names. For example, Catie and Katie would not be grouped together since their first letter differs.
 
 
 # Other notes 
