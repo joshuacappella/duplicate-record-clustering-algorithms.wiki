@@ -16,4 +16,9 @@ To find duplicates, each database entry has its properties such as first name, l
 
 After all the database entries have had their properties grouped together, pairs of entries with two or more shared property clusters are identified for doing a more exhaustive comparison to identify duplicates. The algorithm that was chosen to perform this synthesis of properties between database entries is a variation of the Highly Connected Subgraphs (HCS) algorithm. Read more at: https://en.wikipedia.org/wiki/HCS_clustering_algorithm, or for more insight into our method, view our wiki page [[here|Associative Map Pairwise Clustering]].
 
+A visualization of the process is shown below:
+
+![Highlighted_Clustering_Flow_Done](https://github.com/user-attachments/assets/c39b4433-a9ab-4d8b-a5fc-9212dce34259)
+
+
 A promising alternative to clustering based on properties and using our HCS variation to combine the clusters is MinHashing. It may also be used on database entire entries to cluster them in one step. Learn more about this method [[here|MinHash Based Clustering]].
