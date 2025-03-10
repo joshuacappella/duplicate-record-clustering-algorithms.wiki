@@ -50,6 +50,7 @@ _Assuming each algorithm creates a property cluster list/HashMap of lists. Each 
 # Return list
 ```
 
+An python example of this method can be found in this repository [[here|https://github.com/joshuacappella/duplicate-record-clustering-algorithms/blob/main/cluster_relations.py]]
 
 ## Resources 
 
