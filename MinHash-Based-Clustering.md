@@ -1,6 +1,6 @@
 MinHashing is a locality sensitive hashing algorithm. The concept of locality sensitive hashing is that it generates similar hashes for similar inputs.
 
-This algorithm can be used as a clustering method for specific clusters (Like double metaphone). It could also be used as an alternative to clustering entries based on properties and then combining those clusters. The rest of this page focuses on the use case of replacing the property clustering and HCS variation algorithm.
+This algorithm can be used as a clustering method for specific properties (Like double metaphone). It could also be used as an alternative to clustering entries based on properties and then combining those clusters. The rest of this page focuses on the use case of replacing the property clustering and HCS variation algorithm.
 
 # Pros 
 
