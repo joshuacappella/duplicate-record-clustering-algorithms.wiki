@@ -6,7 +6,7 @@ The current duplicate finding method uses an algorithm that typically runs in O(
 
 [[Definitions]].
 
-To find duplicates, each database entry has its properties such as first name, last name, or email address clustered with other entries which have properties which are similar. Three approaches were explored to perform this clustering this week:
+To find duplicates, we began by performing clustering on single properties such as first name, last name, or email. In other words, start by creating clusters of entries that have the same (or similar) first names, create clusters that have the same (or similar) last names, create clusters that have the same (or similar) email addresses. Three approaches were explored to perform this clustering this week:
 
 1. Storage and retrieval of properties using a trie a fixed number of characters deep. Read more at: https://en.wikipedia.org/wiki/Trie, or for more insight into our method, view our wiki page [[here|Trie Based Clustering]].
 
@@ -14,7 +14,7 @@ To find duplicates, each database entry has its properties such as first name, l
 
 1. MinHash, which groups similar strings together based on how much they have in common. Read more at: https://en.wikipedia.org/wiki/MinHash, or for more insight into our method, view our wiki page [[here|MinHash Based Clustering]].
 
-After all the database entries have had their properties grouped together, pairs of entries with two or more shared property clusters are identified for doing a more exhaustive comparison to identify duplicates. The algorithm that was chosen to perform this synthesis of properties between database entries is a variation of the Highly Connected Subgraphs (HCS) algorithm. Read more at: https://en.wikipedia.org/wiki/HCS_clustering_algorithm, or for more insight into our method, view our wiki page [[here|Associative Map Pairwise Clustering]].
+After all the database entries have had their properties grouped together, pairs of entries with two or more shared property clusters are identified for doing a more exhaustive comparison to identify duplicates. The algorithm that was chosen to perform this synthesis of properties between database entries is a variation of the Highly Connected Subgraphs (HCS) algorithm. The concept is: if two entries are in the same first name and last name cluster, they are likely to be duplicates. If two entries share the same first name cluster, but not other properties match, they're probably not duplicates. Read more at: https://en.wikipedia.org/wiki/HCS_clustering_algorithm, or for more insight into our method, view our wiki page [[here|Associative Map Pairwise Clustering]].
 
 A visualization of the process is shown below:
 
